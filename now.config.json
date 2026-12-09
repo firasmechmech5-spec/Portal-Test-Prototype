@@ -1,0 +1,15 @@
+{
+  "scope": "x_snc_portal_test",
+  "scopeId": "6e80d98b6fbc67ffd172a9b37a6a4cff",
+  "name": "Portal Test Prototype",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}

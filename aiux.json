@@ -1,0 +1,14 @@
+{
+  "name": "Portal Test Prototype",
+  "projectId": "x_snc_portal_test_portal_test_prototype",
+  "basename": "portal-test-prototype",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}
